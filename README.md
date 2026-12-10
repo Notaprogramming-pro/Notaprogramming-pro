@@ -1,6 +1,6 @@
 Hello!
 
-Not many of you will know who I am unless you are here from over by scratch and you came over her (in that case hello again)
+Not many of you will know who I am unless you are here from over by scratch and you came over here (in that case hello again)
 
 I am trying to just make something good-ish, not tryna get no fame, I dont work to have me liked, I work to have me seen,
 
