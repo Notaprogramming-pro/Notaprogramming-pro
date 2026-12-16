@@ -14,4 +14,23 @@ I like to play Team Fortress 2, Minecraft, Legend of Zelda (Breath of the Wild s
 
 Fun fact about me: I used to play Bloxd.io back in my mobile days, one day it gave me a random guest username: Fussykoala, and I kinda just adopted the name, made it my email.
 
+My PC specs (not as good as you think)
+
+- intel core i7 7700
+
+- Toshiba 256GB Nvme Solid State Drive
+
+- 16GB DDR4 2400MHz
+
+- Dell Precision Tower 3620
+
+Planed upgrades for my PC
+
+Nvidia GeForce RTX 3050 6GB
+
++ 32GB DDR4 2400 (48GB DDR4 2400 total)
+
++ 512GB 2.5" SATA SSD (total 768GB storage)
+
+I use linux mint cinnamon by the way.
 Enjoy!
